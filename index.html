@@ -229,6 +229,7 @@ details a{color:var(--green-deep)}
  .step.has-gallery .pick button:last-child{margin-right:auto}
  .step.has-gallery h2{order:3;display:block;margin:22px 0 10px;font-size:clamp(32px,9vw,40px)}
  .step.has-gallery .lead{order:4;display:block;font-size:16.5px}
+ .step.has-gallery .church-note{order:6;margin:16px 20px 0;text-align:center}
  .step.has-gallery .subdesc{order:5;display:block;margin-top:14px;min-height:4.6em;border-left:0;padding-left:0;font-size:15.5px;color:var(--ink-soft)}
  .step.has-gallery .num{font-size:18px}
 }
@@ -242,6 +243,19 @@ details a{color:var(--green-deep)}
 footer{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;padding:26px 0 10px;font-size:14px;color:rgba(253,250,245,.7)}
 footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .copy{font-size:13px;color:rgba(253,250,245,.5);padding-bottom:26px}
+.follow{background:var(--cream);text-align:center;padding:64px 24px 70px}
+.follow h3{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.5vw,44px);line-height:1.1;color:var(--ink)}
+.follow h3 em{color:var(--gold-deep);font-weight:400}
+.follow p{margin:8px 0 22px;font-size:16px;color:var(--ink-soft)}
+.follow .icons{display:flex;justify-content:center;gap:30px}
+.follow a{display:flex;align-items:center;justify-content:center;width:56px;height:56px;transition:transform .2s}
+.follow a:hover,.follow a:focus-visible{transform:translateY(-3px)}
+.follow svg{width:40px;height:40px}
+.follow .ig svg{fill:url(#igGrad)}.follow .fb svg{fill:#1877F2}.follow .yt svg{fill:#FF0000}
+.church-note{max-width:560px;margin:0 0 22px;padding:14px 18px;border-radius:16px;background:rgba(163,184,153,.22);color:var(--ink-soft);font-size:15.5px;line-height:1.5}
+.church-note b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.15;color:var(--ink);margin-bottom:4px}
+.church-note b em{color:var(--gold-deep);font-weight:400}
+.church-note span{display:block}
 .trademark{font-size:12px;color:rgba(253,250,245,.45);max-width:520px;margin:0 auto 10px;line-height:1.45;padding:0 12px}
 
 @media(prefers-reduced-motion:reduce){
@@ -355,6 +369,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
       <article class="step has-gallery" data-step="2">
         <p class="num reveal">Community</p>
         <h2 class="reveal">Pray <em>together.</em></h2>
+        <p class="church-note reveal"><b>Read the Bible together <em>in 2027.</em></b><span>One plan for your whole church, with daily reminders. Members join free with a code.</span></p>
         <p class="reveal lead">Carry each other’s burdens in prayer, quietly and anonymously.</p>
         <div class="tags reveal pick"><button type="button" data-sub="0" data-desc="Share a request anonymously and others pray with a tap. No names, no replies, just prayer." class="sel">Prayer Wall</button><button type="button" data-sub="1" data-h="Walk with &lt;em&gt;people you know.&lt;/em&gt;" data-lead="Start a private, invite-only group to share a reading, set a memory verse and pray through the week." data-desc="Private circles for family, friends or your church, separate from the Prayer Wall.">Groups</button></div>
         <p class="subdesc">Share a request anonymously and others pray with a tap. No names, no replies, just prayer.</p>
@@ -436,6 +451,17 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
     <details><summary>Which Bible translations are included?</summary><p>Ten translations, so you can read in the one that feels like home and compare up to three side by side.</p></details>
     <details><summary>Is it on iPhone?</summary><p>Mercies is available on Google Play. iPhone is coming soon.</p></details>
     <details><summary>Can I delete my account?</summary><p>Yes, any time from inside the app, or from our <a href="/delete-account">delete account page</a>.</p></details>
+  </div>
+</section>
+
+<section class="follow">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".25" stop-color="#FA7E1E"/><stop offset=".5" stop-color="#D62976"/><stop offset=".75" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs></svg>
+  <h3 class="reveal">Follow <em>along.</em></h3>
+  <p class="reveal">Daily verses and short videos.</p>
+  <div class="icons reveal">
+    <a class="ig" href="https://www.instagram.com/merciesapp" target="_blank" rel="noopener noreferrer" aria-label="Mercies on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+    <a class="fb" href="https://www.facebook.com/people/Mercies-Prayer-Bible/61597201141997/" target="_blank" rel="noopener noreferrer" aria-label="Mercies on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></a>
+    <a class="yt" href="https://www.youtube.com/@themerciesapp" target="_blank" rel="noopener noreferrer" aria-label="Mercies on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a>
   </div>
 </section>
 
